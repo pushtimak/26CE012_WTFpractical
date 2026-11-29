@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 4 - DOM and Event Handling</title>
+    <style>
+        body{font-family:Arial,sans-serif;margin:20px;background:#fff;color:#000;}
+        h1,h2{margin-bottom:8px;}
+        .box{background:#fff;padding:16px;margin-bottom:18px;border:2px solid #000;border-radius:8px;}
+        button,input,select{padding:8px;margin:5px 4px 5px 0;border:1px solid #000;border-radius:4px;}
+        button{background:#000;color:#fff;cursor:pointer;}
+        img{width:160px;height:110px;object-fit:cover;border:1px solid #000;filter:grayscale(100%);}
+        .highlight{background:#ddd;padding:5px;}
+        .dark{background:#000;color:#fff;}
+        .dark .box{background:#111;color:#fff;border-color:#fff;}
+        .dark button{background:#fff;color:#000;}
+        #productList li{margin:6px 0;}
+        #menu{display:none;padding:10px;background:#eee;margin-top:8px;}
+        .dark #menu{background:#333;}
+        .output{padding:8px;background:#eee;margin-top:8px;}
+        .dark .output{background:#333;}
+    </style>
+</head>
+<body>
+
+<h1>Practical 4: DOM Manipulation and Event Handling</h1>
+<p>QuickMart Online Store - Beginner JavaScript DOM Demo</p>
+
+<div class="box">
+    <h2>1. Selecting HTML Elements</h2>
+    <p id="selectMessage">This paragraph has id="selectMessage".</p>
+    <p class="demoClass">First element with class="demoClass".</p>
+    <p class="demoClass">Second element with class="demoClass".</p>
+    <button id="selectBtn">Run DOM Selection Demo</button>
+    <p id="selectOutput" class="output">Output will appear here.</p>
+</div>
+
+<div class="box">
+    <h2>2. Change Content, Attribute and Style</h2>
+    <p id="changeText">Original product message.</p>
+    <a id="shopLink" href="https://example.com" target="_blank">Visit Shop</a><br>
+    <button id="contentBtn">Change Content</button>
+    <button id="attributeBtn">Change Link</button>
+    <button id="styleBtn">Change Style</button>
+</div>
+
+<div class="box">
+    <h2>3. Create, Append, Replace and Remove Elements</h2>
+    <ul id="productList">
+        <li>Tablet</li>
+        <li>Keyboard</li>
+    </ul>
+    <button id="addBtn">Add Product</button>
+    <button id="replaceBtn">Replace First Product</button>
+    <button id="removeBtn">Remove Last Product</button>
+</div>
+
+<div class="box">
+    <h2>4. Click and Double-Click Events</h2>
+    <button id="clickBtn">Click Me</button>
+    <button id="doubleBtn">Double-Click Me</button>
+    <p id="clickOutput" class="output">Waiting for action...</p>
+</div>
+
+<div class="box">
+    <h2>5. Mouse Events</h2>
+    <div id="mouseBox" style="padding:25px;border:2px solid #000;width:240px;">Move mouse over this box.</div>
+    <p id="mouseOutput" class="output">Mouse event message will appear here.</p>
+</div>
+
+<div class="box">
+    <h2>6. Keyboard Events</h2>
+    <input type="text" id="nameInput" placeholder="Type your name">
+    <p id="keyOutput" class="output">Key information will appear here.</p>
+</div>
+
+<div class="box">
+    <h2>7. Change Event</h2>
+    <select id="categorySelect">
+        <option value="">Select Category</option>
+        <option value="Mobiles">Mobiles</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Groceries">Groceries</option>
+    </select>
+    <p id="changeOutput" class="output">Selected category will appear here.</p>
+</div>
+
+<div class="box">
+    <h2>8. Theme Switching</h2>
+    <button id="themeBtn">Switch Theme</button>
+</div>
+
+<div class="box">
+    <h2>9. Image Preview</h2>
+    <select id="imageSelect">
+        <option value="https://picsum.photos/id/0/300/200">Laptop</option>
+        <option value="https://picsum.photos/id/96/300/200">Camera</option>
+        <option value="https://picsum.photos/id/1080/300/200">Food</option>
+    </select><br>
+    <img id="previewImage" src="https://picsum.photos/id/0/300/200" alt="Product Preview">
+</div>
+
+<div class="box">
+    <h2>10. Dynamic Menu</h2>
+    <button id="menuBtn">Show / Hide Menu</button>
+    <div id="menu">Home | Shop | Deals | About Us</div>
+</div>
+
+<script src="practical4.js"></script>
+</body>
+</html>
