@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 3 - Digital Trust Bank Utilities</title>
+    <style>
+        body { font-family: "Segoe UI", Tahoma, sans-serif; background: #fff; color: #000; max-width: 960px; margin: 0 auto; padding: 0 16px 30px; line-height: 1.6; }
+        header { background: #000; color: #fff; text-align: center; padding: 22px 12px; border-radius: 0 0 14px 14px; margin-bottom: 22px; }
+        header h1 { margin: 0 0 6px; }
+        section { background: #fff; border: 1px solid #000; border-left: 6px solid #000; padding: 16px; margin-bottom: 18px; border-radius: 10px; }
+        h2 { margin-top: 0; color: #000; font-size: 20px; }
+        label { display: inline-block; min-width: 200px; margin: 6px 0; }
+        input, select, button { padding: 8px; margin: 4px; font-size: 15px; border-radius: 6px; border: 1px solid #000; }
+        button { cursor: pointer; background: #000; color: #fff; border: 0; }
+        button:hover { background: #333; }
+        .result { margin-top: 10px; font-weight: 600; background: #f2f2f2; padding: 10px; border-radius: 6px; min-height: 20px; }
+        table { border-collapse: collapse; margin-top: 8px; width: 100%; }
+        th, td { border: 1px solid #000; padding: 6px; text-align: center; }
+        th { background: #000; color: #fff; }
+        footer { text-align: center; color: #444; font-size: 14px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Practical 3: JavaScript Fundamentals</h1>
+        <p>Digital Trust Bank - variables, operators, conditions, loops, functions and calculations</p>
+    </header>
+
+    <section>
+        <h2>1. Variables: var, let and const</h2>
+        <button onclick="showVariables()">Run Variable Demo</button>
+        <p id="variableResult" class="result"></p>
+    </section>
+
+    <section>
+        <h2>2. Operators</h2>
+        <label>First Number:</label><input type="number" id="num1" value="25"><br>
+        <label>Second Number:</label><input type="number" id="num2" value="4"><br>
+        <button onclick="showOperators()">Run Operator Demo</button>
+        <div id="operatorResult" class="result"></div>
+    </section>
+
+    <section>
+        <h2>3. Loan Eligibility - if / if-else / nested if</h2>
+        <label>Age:</label><input type="number" id="age" value="28"><br>
+        <label>Monthly Income (₹):</label><input type="number" id="income" value="40000"><br>
+        <label>Credit Score:</label><input type="number" id="creditScore" value="750"><br>
+        <button onclick="checkLoanEligibility()">Check Eligibility</button>
+        <p id="loanResult" class="result"></p>
+    </section>
+
+    <section>
+        <h2>4. Account Type - switch</h2>
+        <label>Choose Account:</label>
+        <select id="accountType">
+            <option value="savings">Savings</option>
+            <option value="current">Current</option>
+            <option value="salary">Salary</option>
+            <option value="fd">Fixed Deposit</option>
+        </select>
+        <button onclick="showAccountBenefit()">Show Benefit</button>
+        <p id="accountResult" class="result"></p>
+    </section>
+
+    <section>
+        <h2>5. Simple Interest Table - for loop</h2>
+        <label>Principal Amount (₹):</label><input type="number" id="principal" value="50000"><br>
+        <label>Rate (%):</label><input type="number" id="rate" value="6"><br>
+        <button onclick="generateInterestTable()">Generate 5-Year Table</button>
+        <div id="interestResult" class="result"></div>
+    </section>
+
+    <section>
+        <h2>6. Loop Demo - while and do-while</h2>
+        <button onclick="runLoopDemo()">Run Loop Demo</button>
+        <div id="loopResult" class="result"></div>
+    </section>
+
+    <section>
+        <h2>7. EMI Calculator - Function with Parameters and Return Value</h2>
+        <label>Loan Amount (₹):</label><input type="number" id="loanAmount" value="250000"><br>
+        <label>Annual Interest Rate (%):</label><input type="number" id="emiRate" value="9"><br>
+        <label>Loan Period (Months):</label><input type="number" id="months" value="24"><br>
+        <button onclick="calculateAndShowEMI()">Calculate EMI</button>
+        <p id="emiResult" class="result"></p>
+    </section>
+
+    <footer>Practical 3 - JavaScript Banking Utilities</footer>
+    <script src="practical3.js"></script>
+</body>
+</html>
