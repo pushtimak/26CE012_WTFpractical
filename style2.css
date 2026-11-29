@@ -1,0 +1,40 @@
+body {
+        background-color: lightyellow;
+        font-family: Arial;
+    }
+
+    h1 {
+        color: green;
+        text-align: center;
+    }
+
+    h2 {
+        color: darkgreen;
+    }
+
+    img {
+        width: 100px;
+    }
+
+    a {
+        color: green;
+    }
+
+    table {
+        background-color: white;
+    }
+
+    th {
+        background-color: lightgreen;
+    }
+
+    button {
+        background-color: green;
+        color: white;
+    }
+
+    footer {
+        background-color: lightgreen;
+        text-align: center;
+    }
+
