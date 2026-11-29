@@ -1,0 +1,7 @@
+[
+  {"id":1,"destination":"Rishikesh","title":"Rishikesh Adventure Trip","days":3,"price":7500,"description":"Enjoy river rafting, yoga sessions and the Ganga aarti.","icon":"🏞️"},
+  {"id":2,"destination":"Mysore","title":"Mysore Palace Tour","days":2,"price":5500,"description":"Visit the grand palace, gardens and local silk markets.","icon":"🏰"},
+  {"id":3,"destination":"Darjeeling","title":"Darjeeling Tea Hills Escape","days":5,"price":13000,"description":"See tea gardens, toy train rides and Himalayan sunrise views.","icon":"🏔️"},
+  {"id":4,"destination":"Andaman","title":"Andaman Island Holiday","days":6,"price":18500,"description":"Relax on clear beaches and try snorkelling and scuba diving.","icon":"🏝️"},
+  {"id":5,"destination":"Hampi","title":"Hampi Heritage Walk","days":2,"price":6000,"description":"Explore ancient temples, ruins and stone chariots.","icon":"🛕"}
+]

@@ -1,0 +1,19 @@
+PRACTICAL 6 - BEGINNER TESTING CHECKLIST
+TripNest Holidays
+
+1. Open the main project with VS Code Live Server or Python http.server.
+2. Wait 4 seconds: the special offer appears once.
+3. Wait 4 seconds: the promotional message changes. Try Stop.
+4. Click Load Travel Packages: five package cards are displayed.
+5. Select Rishikesh: only the Rishikesh package is displayed.
+6. Click Show Packages Below Rs.10,000: only Rishikesh, Mysore and Hampi are displayed (with All Destinations selected).
+7. Click Reset Filters: all five cards return.
+8. Click Test Error Handling: an error message appears for a missing JSON file.
+9. Click Load Travel Packages again: the five cards return.
+10. Click Simulate Booking Request: callback confirmation appears after 1.5 seconds.
+11. Choose Mysore and switch to dark theme; refresh then Load Travel Packages.
+    Expected: dark theme and Mysore filter return.
+12. Enter a guest name, Save Session Name, and refresh the page.
+    Expected: guest name is remembered within the current tab session.
+13. Repeat essential actions on a mobile-sized browser window.
+14. Open Developer Tools > Console; confirm no unexpected errors.
